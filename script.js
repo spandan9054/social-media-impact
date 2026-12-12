@@ -3,7 +3,7 @@
    No loading animation: submit -> real API call -> result.
    ========================================================= */
 
-const API_URL = "https://social-media-impact-3.onrender.com";
+const API_URL = "https://smi-llgm.onrender.com";
 
 const SECTION_IDS = ["sec-profile", "sec-habits", "sec-sleep", "sec-academic"];
 
